@@ -3,9 +3,9 @@
 * Adding kinds of candies with unique names
 * Adding and cancelling promotion on candies
 * View candy reserves
-* Replenish candy suplies
+* Replenish candy supplies
 * Register purchase
-  - calculete cost
+  - calculate cost
   - check if the customer will get discount
 * Register customer
 * Give discount to customer
