@@ -1,7 +1,7 @@
 ## Application features
 
 * Adding kinds of candies with unique names
-* Adding and cancelling promotion on candies
+* Adding and cancelling promotions on candies
 * View candy reserves
 * Replenish candy supplies
 * Register purchase
