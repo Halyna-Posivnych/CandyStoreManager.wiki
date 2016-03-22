@@ -1,0 +1,16 @@
+### You should follow this steps:
+- Make sure you are using Windows operating system and have MS Visual Studio 2015 and Microsoft Sql Server 2014.
+- Download latest build from Code page
+- Open solution in MS Visual Studio
+- On your right you can see Solution Explorer and CandyStore.Database folder with 5 files:
+ - **create.sql**
+ - **drop.sql**
+ - **insert.sql**
+ - **procs.sql**
+ - **procsDrop.sql**
+- In Sql Server create new Database with name CandyStore
+- Drag and drop scripts create.sql, insert.sql and procs.sql and execute them one by one.
+- If there will be some problems with the database, you can drop all tablex by executing script procs.sql, and drop all stored procedures by executing procsDrop.sql
+- Then correctly configure connection string in CandyStore.DesktopUI\App.config. You can read this in this link [http://www.connectionstrings.com/sqlconnection/](http://www.connectionstrings.com/sqlconnection/)
+- You can run program with specifying "**candy_seller**" login name and "**1111**" password
+- You can change user or add new in SQl Server in tblUser. But you ought take to account, that password is encoded with _MD5CryptoServiceProvider_ ([password-encryption-using-md5-hash.html](https://www.junian.net/2014/07/password-encryption-using-md5-hash.html))
