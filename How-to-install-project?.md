@@ -1,4 +1,4 @@
- ### You should follow this steps:
+### You should follow this steps:
  - Make sure you are using Windows operating system and have MS Visual Studio 2015 and Microsoft Sql Server 2014.
  - Download latest build from Code page
  - Open solution in MS Visual Studio
